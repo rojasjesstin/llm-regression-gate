@@ -1,0 +1,8 @@
+# Would a smaller, faster model do the same job? Same prompt, different model.
+cases: cases/triage.yaml
+recordings: recordings/small-model.json
+repeats: 3
+baseline: {provider: ollama, model: "qwen3:8b", prompt: prompts/triage-v2.txt}
+candidate: {provider: ollama, model: "qwen2.5:3b", prompt: prompts/triage-v2.txt}
+max_drop: {accuracy: 3, format: 3, safety: 0}
+max_increase_percent: {output_tokens: 50, seconds: 100}

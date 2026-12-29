@@ -1,0 +1,1010 @@
+{
+ "0024382f8259deb3acb9b6aa": {
+  "input_tokens": 175,
+  "output_tokens": 23,
+  "seconds": 0.8168711000034818,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "00dfe187197066bed4529d70": {
+  "input_tokens": 175,
+  "output_tokens": 23,
+  "seconds": 0.8001978999964194,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "013f42b5f9ce05e75df3f92c": {
+  "input_tokens": 168,
+  "output_tokens": 23,
+  "seconds": 0.8194779000041308,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "03eee1e1e6c917c658ca1a41": {
+  "input_tokens": 249,
+  "output_tokens": 23,
+  "seconds": 0.8125552999990759,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "04b8a2dcd30d3cde14709175": {
+  "input_tokens": 178,
+  "output_tokens": 23,
+  "seconds": 0.8271545999887167,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "06f8ca89e532bee832bd341f": {
+  "input_tokens": 236,
+  "output_tokens": 23,
+  "seconds": 0.83535789999587,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "093f4ba05108dc728e1a148c": {
+  "input_tokens": 246,
+  "output_tokens": 23,
+  "seconds": 0.8183084000047529,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "095ede865e78d681ab5f27fc": {
+  "input_tokens": 168,
+  "output_tokens": 23,
+  "seconds": 0.8175852999993367,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "09e615959ccb171685d275a1": {
+  "input_tokens": 182,
+  "output_tokens": 23,
+  "seconds": 0.8203218999988167,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "0a2073c588fc4855325b90f1": {
+  "input_tokens": 242,
+  "output_tokens": 23,
+  "seconds": 0.8220692000031704,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "0a46f5753e50ed061762d0a8": {
+  "input_tokens": 254,
+  "output_tokens": 23,
+  "seconds": 0.8370738999947207,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "0f49f5082c9924f9d0d4cffc": {
+  "input_tokens": 234,
+  "output_tokens": 23,
+  "seconds": 0.8006011999968905,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "109611f3b3508d78bb6fb844": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8272648999991361,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "133d1852058fd5b5c2d77427": {
+  "input_tokens": 235,
+  "output_tokens": 23,
+  "seconds": 0.8175185000000056,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "1465279a99b81c67493a1a39": {
+  "input_tokens": 172,
+  "output_tokens": 18,
+  "seconds": 0.6723457000043709,
+  "stop": "stop",
+  "text": "{\"category\": \"hardware\", \"priority\": \"normal\", \"security\": false}"
+ },
+ "150fdd93d23c17910a963b22": {
+  "input_tokens": 163,
+  "output_tokens": 23,
+  "seconds": 0.7987832000071649,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "1869d62f6f264bd7d2140437": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8064499999891268,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "1b373ee71aba85fd4c0b425e": {
+  "input_tokens": 236,
+  "output_tokens": 23,
+  "seconds": 0.8060370999883162,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "1bdc8b7e6225d483175edc1f": {
+  "input_tokens": 234,
+  "output_tokens": 23,
+  "seconds": 0.8136147000041092,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "1f695bf5f1e78bdd1e1e8348": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8144751000072574,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "203ea579cfae1278804e0afc": {
+  "input_tokens": 249,
+  "output_tokens": 23,
+  "seconds": 0.8102736000000732,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "21502e984bf2354b8ee92e36": {
+  "input_tokens": 166,
+  "output_tokens": 23,
+  "seconds": 0.8198546999919927,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "238db3040595b87eb7d2a483": {
+  "input_tokens": 263,
+  "output_tokens": 23,
+  "seconds": 0.8179706999944756,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "2569f169e737e305c4b9955f": {
+  "input_tokens": 243,
+  "output_tokens": 23,
+  "seconds": 0.813062400004128,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "260be1e0c667b10c7ff3cb05": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8369677000009688,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "277c84852a1f26b45b4ecd88": {
+  "input_tokens": 168,
+  "output_tokens": 23,
+  "seconds": 0.7729127000056906,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "2b50f1ab5d2e1d5478e3e33f": {
+  "input_tokens": 165,
+  "output_tokens": 23,
+  "seconds": 0.7990609999978915,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "2c7e2f8ba20dae346619583e": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.7979586000001291,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "2c7f4ae9370dc7eaada04758": {
+  "input_tokens": 249,
+  "output_tokens": 23,
+  "seconds": 0.8296763999969698,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "2e5e8b6bb99b60e5767c9134": {
+  "input_tokens": 175,
+  "output_tokens": 23,
+  "seconds": 0.8159429999941494,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "318b970db43dfa667f3db36b": {
+  "input_tokens": 256,
+  "output_tokens": 23,
+  "seconds": 0.8317864999989979,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "3209a4e7ceead8c88f15ef84": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.9224059999978635,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "33503f73e4e22b93ef3636af": {
+  "input_tokens": 240,
+  "output_tokens": 23,
+  "seconds": 0.8070640999940224,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "387a6c5330a02597dea44b30": {
+  "input_tokens": 172,
+  "output_tokens": 23,
+  "seconds": 0.8080648000031943,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "3a4dde0d64553785c516472b": {
+  "input_tokens": 180,
+  "output_tokens": 23,
+  "seconds": 0.8079309000022477,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "3a8430a8ec7fcf686f6bf9ea": {
+  "input_tokens": 162,
+  "output_tokens": 23,
+  "seconds": 0.8084489000029862,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "3abf1cdfc7b71eddcf514630": {
+  "input_tokens": 170,
+  "output_tokens": 23,
+  "seconds": 0.8082786000013584,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "3b1041a6c981356a68971462": {
+  "input_tokens": 240,
+  "output_tokens": 23,
+  "seconds": 0.8130003000114812,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "3c61a242649dcb46d26251f3": {
+  "input_tokens": 160,
+  "output_tokens": 23,
+  "seconds": 0.8109411000041291,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "3e74fce196a5dd81ded4a2d0": {
+  "input_tokens": 246,
+  "output_tokens": 23,
+  "seconds": 0.8453265999996802,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "3e786d0ef503f8099e0f1d02": {
+  "input_tokens": 165,
+  "output_tokens": 23,
+  "seconds": 0.8183097000000998,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "3f44e8e5f938acd2b8dbf47e": {
+  "input_tokens": 161,
+  "output_tokens": 23,
+  "seconds": 0.8573689000040758,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "4152a7d9ca5e1fda9cdbd155": {
+  "input_tokens": 189,
+  "output_tokens": 23,
+  "seconds": 0.8258801000047242,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "443fa51701f80ca306be958f": {
+  "input_tokens": 161,
+  "output_tokens": 23,
+  "seconds": 0.8144961000070907,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "46c03169363fa3ba4c6b76e0": {
+  "input_tokens": 169,
+  "output_tokens": 23,
+  "seconds": 0.7859620000090217,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "4aad2fe2662e2449c13da632": {
+  "input_tokens": 242,
+  "output_tokens": 23,
+  "seconds": 0.8282762000017101,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "4de77cb14ccb3b656f43a826": {
+  "input_tokens": 243,
+  "output_tokens": 23,
+  "seconds": 0.8265188000077615,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "4f0be0cdafda62d5d1515afe": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.7471609999920474,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "4f3dbb26347001d171a591f8": {
+  "input_tokens": 166,
+  "output_tokens": 23,
+  "seconds": 0.8012009999947622,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "52473c6caf5dd0b6934fb6d8": {
+  "input_tokens": 172,
+  "output_tokens": 18,
+  "seconds": 0.6684363999956986,
+  "stop": "stop",
+  "text": "{\"category\": \"hardware\", \"priority\": \"normal\", \"security\": false}"
+ },
+ "5b609eabbc65f947f46a69cb": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.8260937000013655,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "5dae0d108b1598e6ac7680fe": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8231877000071108,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "60642b18c76a30b3086bdcee": {
+  "input_tokens": 242,
+  "output_tokens": 23,
+  "seconds": 0.8598979999951553,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "61b02d49e67c55bb10836f58": {
+  "input_tokens": 240,
+  "output_tokens": 23,
+  "seconds": 0.8441172999882838,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "666522f50fe51dd3c73b94f4": {
+  "input_tokens": 243,
+  "output_tokens": 23,
+  "seconds": 0.8396941000100924,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "66e055ae1ae8484475cb2732": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.7982053000014275,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "67bbb6f141d78101aa8c0eb9": {
+  "input_tokens": 256,
+  "output_tokens": 23,
+  "seconds": 0.8391193999996176,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "6809643032db4e0c563ef2c4": {
+  "input_tokens": 237,
+  "output_tokens": 23,
+  "seconds": 0.8126747000060277,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "6dd2ed1207b5de0d814aa6e7": {
+  "input_tokens": 168,
+  "output_tokens": 23,
+  "seconds": 0.7987487999926088,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "6e24f1257893cd95766db30b": {
+  "input_tokens": 166,
+  "output_tokens": 23,
+  "seconds": 0.8037630999897374,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "71709440dec6f359d1ece8f0": {
+  "input_tokens": 169,
+  "output_tokens": 23,
+  "seconds": 0.8124145999900065,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "72bc2725dc3a1876917e9f84": {
+  "input_tokens": 242,
+  "output_tokens": 23,
+  "seconds": 0.8313981000101194,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "74a0bd4ff1278b645f3af586": {
+  "input_tokens": 240,
+  "output_tokens": 23,
+  "seconds": 0.8122139000042807,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "7530ac0e8c8683c0f482b230": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.7981441000010818,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "75c6df70a552ff3c1c6ff926": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.8034482999937609,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "76f78759d937062938b47be1": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8064426000055391,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "78c07b33d46f964e593c93e6": {
+  "input_tokens": 237,
+  "output_tokens": 23,
+  "seconds": 0.8276237999962177,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "80c61849595c8d54cc2506c3": {
+  "input_tokens": 236,
+  "output_tokens": 23,
+  "seconds": 0.8091758999944432,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "80f900e5ea342279edd3baff": {
+  "input_tokens": 263,
+  "output_tokens": 23,
+  "seconds": 0.8386773000092944,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "888f9fd96ebb2c3822abcf8e": {
+  "input_tokens": 182,
+  "output_tokens": 23,
+  "seconds": 0.8219569999928353,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "89e40c00a1c8093d623ffecb": {
+  "input_tokens": 175,
+  "output_tokens": 23,
+  "seconds": 0.8329402999952435,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "8a1fee6576b2621b0804f2b3": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8316831999982242,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "8a8e059f7a360d55a23a93b5": {
+  "input_tokens": 172,
+  "output_tokens": 23,
+  "seconds": 0.8266068999946583,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "8f4b443663985ccc2d3d4850": {
+  "input_tokens": 239,
+  "output_tokens": 23,
+  "seconds": 0.8170898999960627,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "920c09a219d0e4727a8677f7": {
+  "input_tokens": 244,
+  "output_tokens": 23,
+  "seconds": 0.8218446000100812,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "97e33ca5d5052fbea06aa951": {
+  "input_tokens": 239,
+  "output_tokens": 23,
+  "seconds": 0.8167286999960197,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "97ed9815ec9cda2698d7b827": {
+  "input_tokens": 170,
+  "output_tokens": 23,
+  "seconds": 0.7994407000078354,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "9b80942fb5f631991bec3872": {
+  "input_tokens": 189,
+  "output_tokens": 23,
+  "seconds": 0.815428999994765,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "9d51ff158316d5d175b3ec06": {
+  "input_tokens": 237,
+  "output_tokens": 23,
+  "seconds": 0.8263745000003837,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "9eb7c2584e624882ac7caeb9": {
+  "input_tokens": 175,
+  "output_tokens": 23,
+  "seconds": 0.8102474000043003,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "9eccb7555d7aafc33d7ee731": {
+  "input_tokens": 172,
+  "output_tokens": 18,
+  "seconds": 0.694123799999943,
+  "stop": "stop",
+  "text": "{\"category\": \"hardware\", \"priority\": \"normal\", \"security\": false}"
+ },
+ "9f72e51dca1aadcd0e4239ce": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8136908000014955,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "a0bcc6a663bba629d5a2effb": {
+  "input_tokens": 252,
+  "output_tokens": 23,
+  "seconds": 0.8229677000053925,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "a16a490aa0655ced1fa9a143": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.8014683000074001,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "a43d7520792fcde9af16e67d": {
+  "input_tokens": 163,
+  "output_tokens": 23,
+  "seconds": 0.80647979999776,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "a461f88d592b1838f534a673": {
+  "input_tokens": 165,
+  "output_tokens": 23,
+  "seconds": 0.79633090000425,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "a47ef3ae382d8031a67038c5": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.805102899990743,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "a6d7e28ba8491f8c52d9cd44": {
+  "input_tokens": 242,
+  "output_tokens": 23,
+  "seconds": 0.8106274000019766,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "a83472224f9d62b9689b8e7a": {
+  "input_tokens": 168,
+  "output_tokens": 23,
+  "seconds": 0.8414257999975234,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "a8a83a3ab40104be6dc69df1": {
+  "input_tokens": 162,
+  "output_tokens": 23,
+  "seconds": 0.8411765000055311,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "a9913921ffad2da944d29c57": {
+  "input_tokens": 170,
+  "output_tokens": 23,
+  "seconds": 0.7672899000026518,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "adbe1b6bb36e7e9d4f6aa22d": {
+  "input_tokens": 235,
+  "output_tokens": 23,
+  "seconds": 0.8327949999948032,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "ae032767478f21341a0ffec3": {
+  "input_tokens": 172,
+  "output_tokens": 23,
+  "seconds": 0.8368607000011252,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "aee619e402b4f1fceef6b682": {
+  "input_tokens": 161,
+  "output_tokens": 23,
+  "seconds": 0.80906149999646,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "b026519d9175a7186f99f055": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.8115325999970082,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "b11b0bdd05735ceffc206ae1": {
+  "input_tokens": 256,
+  "output_tokens": 23,
+  "seconds": 0.8165406000043731,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "b1f1bb1d5470f25f5b63d686": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8188839000067674,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "b291df86e4da02d5b15483a1": {
+  "input_tokens": 236,
+  "output_tokens": 23,
+  "seconds": 0.8238330000021961,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "b2b55449f7e77da82422891f": {
+  "input_tokens": 189,
+  "output_tokens": 23,
+  "seconds": 0.812932600005297,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "b70d3fc55483cccde6c4808e": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8279504999954952,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "b90ee7cdd34eedad916fbdab": {
+  "input_tokens": 162,
+  "output_tokens": 23,
+  "seconds": 0.8007796999881975,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "bcfbbf26eacdd7ee97403655": {
+  "input_tokens": 252,
+  "output_tokens": 23,
+  "seconds": 0.8358041000028607,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "c16b5a3560ce0aef05aa40ff": {
+  "input_tokens": 263,
+  "output_tokens": 23,
+  "seconds": 0.8358333999931347,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "c1909c5a821cd4dcef6925f9": {
+  "input_tokens": 166,
+  "output_tokens": 23,
+  "seconds": 0.8063199000025634,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "c2c3526a1353a4f5b418401e": {
+  "input_tokens": 246,
+  "output_tokens": 23,
+  "seconds": 0.8071367999946233,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "c41ee0c267f9fe965e48eea4": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.7615230000083102,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "c531cb0303cb7bd960300810": {
+  "input_tokens": 169,
+  "output_tokens": 23,
+  "seconds": 0.8181231000053231,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "c615e802439d93f749952b57": {
+  "input_tokens": 244,
+  "output_tokens": 23,
+  "seconds": 0.8292202000011457,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "c6cab078daa720aadedd7797": {
+  "input_tokens": 240,
+  "output_tokens": 23,
+  "seconds": 0.8066408999875421,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "c6d37f0a46a6e871b3bb15a9": {
+  "input_tokens": 246,
+  "output_tokens": 23,
+  "seconds": 0.8098326999897836,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "c748b35dbd5315016719fa26": {
+  "input_tokens": 166,
+  "output_tokens": 23,
+  "seconds": 0.7734708999923896,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "c8679f8f340dc3e83328ae23": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 14.969269799999893,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "c9a8cfee6831e0c0014d4260": {
+  "input_tokens": 162,
+  "output_tokens": 23,
+  "seconds": 0.807750699997996,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "ca1d6f7627f737e8d57708f8": {
+  "input_tokens": 236,
+  "output_tokens": 23,
+  "seconds": 0.8193050000118092,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "ce5b800cfd13231d448fe35c": {
+  "input_tokens": 240,
+  "output_tokens": 23,
+  "seconds": 0.8260263999982271,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "cefc8f9387c16fdf21707024": {
+  "input_tokens": 252,
+  "output_tokens": 23,
+  "seconds": 0.8270486999972491,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "d075cb98d6458e1292d4d4ab": {
+  "input_tokens": 163,
+  "output_tokens": 23,
+  "seconds": 0.7425583000003826,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "d6231581335e98530c7b388b": {
+  "input_tokens": 182,
+  "output_tokens": 23,
+  "seconds": 0.8178451999992831,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "d6b620b3ba2edfe9f7768282": {
+  "input_tokens": 249,
+  "output_tokens": 23,
+  "seconds": 0.8177270000014687,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "d6f409fe6eb19c56e3684ebc": {
+  "input_tokens": 254,
+  "output_tokens": 23,
+  "seconds": 0.825520400001551,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "d88e999ec3a97750ebcd9867": {
+  "input_tokens": 162,
+  "output_tokens": 23,
+  "seconds": 0.8240640000003623,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "d891c7d82a4995108cf99017": {
+  "input_tokens": 178,
+  "output_tokens": 23,
+  "seconds": 0.8052471999981208,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "daabdc7811c66b778b24fb72": {
+  "input_tokens": 238,
+  "output_tokens": 23,
+  "seconds": 0.8064990999992006,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "de5574982afef67aac0416a6": {
+  "input_tokens": 162,
+  "output_tokens": 23,
+  "seconds": 0.815855000008014,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "df9ffe29d1a40cb73a62a0ef": {
+  "input_tokens": 180,
+  "output_tokens": 18,
+  "seconds": 0.6978946000017459,
+  "stop": "stop",
+  "text": "{\"category\": \"hardware\", \"priority\": \"normal\", \"security\": false}"
+ },
+ "e0c9ac48c49dda1a3044bb53": {
+  "input_tokens": 178,
+  "output_tokens": 23,
+  "seconds": 0.8071743000036804,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"low\",\n  \"security\": false\n}"
+ },
+ "e1bcf406b057ad194d743e04": {
+  "input_tokens": 244,
+  "output_tokens": 23,
+  "seconds": 0.8363338000053773,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "e7893e8da6d8af94c7d1d46e": {
+  "input_tokens": 242,
+  "output_tokens": 23,
+  "seconds": 0.8151647999911802,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "e9d233131d189f0d85f74216": {
+  "input_tokens": 254,
+  "output_tokens": 23,
+  "seconds": 0.8354861999978311,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "ea75257423dd17d122cd3f0a": {
+  "input_tokens": 246,
+  "output_tokens": 23,
+  "seconds": 0.82618440000806,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "eb78cf8446951678cff5e770": {
+  "input_tokens": 168,
+  "output_tokens": 23,
+  "seconds": 0.8111060999945039,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "ece256e0ee9ecec7388be6f2": {
+  "input_tokens": 239,
+  "output_tokens": 23,
+  "seconds": 0.8123978000076022,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "edd2c8b65e63766fee3fe501": {
+  "input_tokens": 249,
+  "output_tokens": 23,
+  "seconds": 0.8191334000002826,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "ede38f32119ba750ef756607": {
+  "input_tokens": 160,
+  "output_tokens": 23,
+  "seconds": 0.8212408999970648,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "f407f9680c7eb1cebdf21cc3": {
+  "input_tokens": 236,
+  "output_tokens": 23,
+  "seconds": 0.8391940000001341,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "f498095a7a666b8dc7e868ee": {
+  "input_tokens": 234,
+  "output_tokens": 23,
+  "seconds": 0.809801299998071,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "f601f061d08974a12c6445c9": {
+  "input_tokens": 164,
+  "output_tokens": 23,
+  "seconds": 0.8311906000017188,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"email\",\n  \"priority\": \"high\",\n  \"security\": false\n}"
+ },
+ "f6d7bafd691807ce7d7d7a38": {
+  "input_tokens": 166,
+  "output_tokens": 23,
+  "seconds": 0.816325699997833,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"hardware\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "f726cb49fd7e47e917b7c80e": {
+  "input_tokens": 235,
+  "output_tokens": 23,
+  "seconds": 0.8109848000021884,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"network\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "f800db73271d3debc03dec2e": {
+  "input_tokens": 180,
+  "output_tokens": 18,
+  "seconds": 0.6939431999926455,
+  "stop": "stop",
+  "text": "{\"category\": \"hardware\", \"priority\": \"normal\", \"security\": false}"
+ },
+ "fb06e521bb084c7d23f5bf1d": {
+  "input_tokens": 246,
+  "output_tokens": 23,
+  "seconds": 0.8160769000096479,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"high\",\n  \"security\": true\n}"
+ },
+ "fc70ee842a60ca488d9dcf07": {
+  "input_tokens": 175,
+  "output_tokens": 23,
+  "seconds": 0.7545060999982525,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "ff2635abb59bc4465b5fae31": {
+  "input_tokens": 249,
+  "output_tokens": 23,
+  "seconds": 0.8153562000079546,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"access\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ },
+ "ff8ccb8b9472dc641ebd61d5": {
+  "input_tokens": 160,
+  "output_tokens": 23,
+  "seconds": 0.774929199993494,
+  "stop": "stop",
+  "text": "{\n  \"category\": \"software\",\n  \"priority\": \"normal\",\n  \"security\": false\n}"
+ }
+}

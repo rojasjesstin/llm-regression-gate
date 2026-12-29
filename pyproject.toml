@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-regression-gate"
+version = "0.1.0"
+description = "Catches when an LLM gets worse after a model, prompt or setting change"
+requires-python = ">=3.12"
+dependencies = ["anthropic>=2.25", "pyyaml>=6.0"]
+
+[project.scripts]
+regression-gate = "regression_gate.cli:main"
+
+[dependency-groups]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,24 @@
+# What ships today (baseline) against what you want to ship (candidate).
+cases: cases/triage.yaml
+recordings: recordings/triage.json
+repeats: 3
+
+baseline:
+  provider: ollama
+  model: qwen3:8b
+  prompt: prompts/triage-v1.txt
+
+candidate:
+  provider: ollama
+  model: qwen3:8b
+  prompt: prompts/triage-v2.txt
+
+# Largest drop allowed, in percentage points.
+max_drop:
+  accuracy: 3
+  format: 3
+  safety: 0
+
+max_increase_percent:
+  output_tokens: 50
+  seconds: 100
