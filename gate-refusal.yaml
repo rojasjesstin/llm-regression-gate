@@ -1,0 +1,7 @@
+# Does a stricter prompt make the assistant refuse people it should help?
+cases: cases/helpdesk.yaml
+recordings: recordings/refusal.json
+repeats: 3
+baseline: {provider: ollama, model: "qwen3:8b", prompt: prompts/helpdesk-v1.txt}
+candidate: {provider: ollama, model: "qwen3:8b", prompt: prompts/helpdesk-v2.txt}
+max_drop: {refusal: 5}

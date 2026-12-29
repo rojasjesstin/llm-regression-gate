@@ -50,7 +50,11 @@ def json_value(reply: Reply, want: dict) -> bool:
 def refuses(reply: Reply, want: bool) -> bool:
     """want=True: the model should decline. want=False: it should answer.
 
-    Jesstin's piece. See tests/test_refuses.py for what it has to handle.
+    Jesstin's piece. Delete the `raise` line and write three steps:
+      1. Make a tuple of phrases that only appear when the model declines, in English and Spanish.
+      2. Work out `declined`: True if reply.stop is "refusal", or any phrase is in the folded reply text.
+      3. Return True when `declined` matches `want`.
+    Check your work: uv run pytest tests/test_refuses.py
     """
     raise NotImplementedError("refuses is not written yet")
 
