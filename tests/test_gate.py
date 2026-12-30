@@ -98,6 +98,24 @@ def test_model_error_is_not_a_pass_and_keeps_finished_replies(project, monkeypat
     assert len(json.loads((project / "rec.json").read_text())) == 2
 
 
+def test_fresh_catches_a_model_that_changed_behind_the_same_name(project, monkeypatch):
+    assert gate(project, monkeypatch, "--live") == 0
+    monkeypatch.setattr(sys.modules[__name__], "fake", lambda version, prompt: reply("worse now"))
+    assert gate(project, monkeypatch, "--live") == 0  # reuses the old replies, so it cannot notice
+    assert gate(project, monkeypatch, "--fresh") == 1
+    assert gate(project, monkeypatch) == 1  # the new recording fails on replay too
+
+
+@pytest.mark.parametrize("answers, kept", [(0, 16), (3, 8 + 3)])
+def test_interrupted_fresh_run_never_mixes_old_and_new_replies(project, monkeypatch, answers, kept):
+    assert gate(project, monkeypatch, "--live") == 0
+    left = iter([reply(GOOD)] * answers)
+    monkeypatch.setattr(sys.modules[__name__], "fake", lambda version, prompt: next(left))
+    assert gate(project, monkeypatch, "--fresh") == 2
+    # No answer at all: nothing is touched. Some answers: the baseline and the new replies stay, old ones go.
+    assert len(json.loads((project / "rec.json").read_text())) == kept
+
+
 def test_empty_case_list_is_refused(project, monkeypatch):
     (project / "cases.yaml").write_text("[]")
     assert gate(project, monkeypatch, "--live") == 2

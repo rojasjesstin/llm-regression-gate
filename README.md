@@ -57,6 +57,8 @@ uv run regression-gate gate-refusal.yaml   # fails on purpose, see Refusals
 
 After changing a prompt, model or case, add `--live` to record new replies, then commit the recordings file. Without a new recording the run stops with an error, so a changed prompt cannot pass on old replies.
 
+A model can also change while its name stays the same, for example after a provider update. `--live` cannot see that, because it reuses replies it already has. Use `--fresh` instead: it asks the candidate everything again and compares the new replies with the saved baseline.
+
 Exit codes: 0 is safe to ship, 1 means it got worse, 2 means the test could not run.
 
 ## Known limits
@@ -65,7 +67,7 @@ Exit codes: 0 is safe to ship, 1 means it got worse, 2 means the test could not 
 - 24 tickets is a small set. One ticket failing every time moves accuracy by 5 points.
 - The refusal check matches phrases. It misses new wordings, and replies that decline but then help anyway. It can also flag a helpful reply, such as "Si no se puede abrir Excel, reinicia" (if Excel can't be opened, restart). Read some replies by hand before trusting it on a new model, or use a `rubric` check.
 - In the refusal example, chance alone moves the baseline 6 points, more than the 5 point limit. It needs more cases.
-- Speed is recorded on one computer, so compare it only within the same recording.
+- Speed is recorded on one computer, so compare it only within the same recording. After `--fresh`, the two sides were recorded at different times.
 - Anyone who can edit the recordings file can fake a pass, so review changes to it.
 
 Built by Jesstin Rojas with AI assistance.

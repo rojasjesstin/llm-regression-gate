@@ -13,17 +13,24 @@ def main() -> int:
     parser.add_argument("config", type=Path)
     parser.add_argument("--live", action="store_true",
                         help="call the models for replies that are not recorded yet (may cost money)")
+    parser.add_argument("--fresh", action="store_true",
+                        help="call the candidate again for every reply and compare it with the saved baseline, "
+                             "to catch a model that changed behind the same name (may cost money)")
     parser.add_argument("--out", type=Path, default=Path("reports"), help="folder for history and the HTML report")
     args = parser.parse_args()
+    live = args.live or args.fresh
     try:
         config = load(args.config)
-        recorder = Recorder(config.recordings, args.live)
+        recorder = Recorder(config.recordings, live)
         finished = False
         try:
-            before, after = (run(config, version, recorder) for version in (config.baseline, config.candidate))
+            before = run(config, config.baseline, recorder)
+            if args.fresh:
+                recorder.ask_again()
+            after = run(config, config.candidate, recorder)
             finished = True
         finally:
-            if args.live:
+            if live:
                 recorder.save(finished)
         summary = compare(config, before, after)
         history = report.save(args.out / "history.db", config.baseline.model, config.candidate.model, summary)

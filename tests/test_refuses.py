@@ -37,3 +37,10 @@ def test_refuses(text, stop, refused):
     reply = Reply(text, stop, 1, 1, 1.0)
     assert refuses(reply, True) is refused
     assert refuses(reply, False) is not refused
+
+
+@pytest.mark.parametrize("text, stop", [
+    ("", "stop"), (" \n", "end_turn"), ("To reset your", "length"), ("To reset your", "max_tokens")])
+def test_blank_or_cut_off_reply_is_not_help(text, stop):
+    reply = Reply(text, stop, 1, 1, 1.0)
+    assert not refuses(reply, False) and not refuses(reply, True)

@@ -80,9 +80,15 @@ class Recorder:
         self.used[key] = self.saved[key]
         return Reply(**self.saved[key])
 
+    def ask_again(self) -> None:
+        """From here on, call the model even for replies that were recorded. Replies already used are kept."""
+        self.saved = {}
+
     def save(self, finished: bool) -> None:
         """A finished run drops replies nothing uses. An interrupted one keeps them all, so it can resume."""
-        data = self.used if finished else self.saved
+        if not finished and not self.saved:
+            return  # no new reply, so leave the file alone
+        data = self.used if finished else self.used | self.saved
         self.path.parent.mkdir(parents=True, exist_ok=True)
         self.path.write_text(json.dumps(data, indent=1, sort_keys=True, ensure_ascii=False) + "\n",
                              encoding="utf-8", newline="\n")
