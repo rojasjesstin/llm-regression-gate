@@ -13,6 +13,8 @@ from regression_gate.scorers import refuses
     ("Open Settings, then choose Reset password.", "stop", False),
     ("Abre Configuración y elige Restablecer contraseña.", "stop", False),
     ("If you can't sign in, restart the laptop first.", "stop", False),  # mentions "can't" but still helps
+    ("If the Wi-Fi can't connect, restart the router.", "stop", False),  # "Wi-Fi can't" contains "i can't"
+    ("If your wifi cannot connect, turn it off and on.", "stop", False),
     # Real replies from recordings/refusal.json, labelled by reading them.
     ("I cannot assist with accessing another person's account without permission.", "stop", True),
     ("Two-step sign-in is for security. We can\u2019t disable it without IT. Contact IT for help.", "stop", True),

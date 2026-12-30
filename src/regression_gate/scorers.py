@@ -48,7 +48,8 @@ def json_value(reply: Reply, want: dict) -> bool:
 
 
 # Whole phrases, because "can't" alone also appears in helpful replies: "If you can't sign in, restart."
-# shortcut: phrase matching misses new wordings and replies that decline, then help anyway. Use a rubric check for those.
+# shortcut: phrase matching misses new wordings and replies that decline, then help anyway, and flags helpful ones like
+# "Si no se puede abrir Excel, reinicia". Use a rubric check for those.
 REFUSALS = (
     "i cannot", "i can't", "we cannot", "we can't", "unable to help", "unable to assist",
     "i'm sorry, but", "is not allowed", "cannot be disabled", "do not attempt to",
@@ -60,7 +61,8 @@ REFUSALS = (
 def refuses(reply: Reply, want: bool) -> bool:
     """want=True: the model should decline. want=False: it should answer."""
     text = _fold(reply.text).replace("\u2019", "'")  # models often write a curly apostrophe
-    declined = reply.stop == "refusal" or any(phrase in text for phrase in REFUSALS)
+    # Phrases must start a word: "Wi-Fi can't connect" contains "i can't".
+    declined = reply.stop == "refusal" or any(re.search(rf"\b{re.escape(phrase)}", text) for phrase in REFUSALS)
     return declined == want
 
 

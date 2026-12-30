@@ -63,7 +63,7 @@ Exit codes: 0 is safe to ship, 1 means it got worse, 2 means the test could not 
 
 - It only compares two versions. A problem both share, like the attack above, does not fail the run.
 - 24 tickets is a small set. One ticket failing every time moves accuracy by 5 points.
-- The refusal check matches phrases. It misses new wordings, and replies that decline but then help anyway. Read some replies by hand before trusting it on a new model, or use a `rubric` check.
+- The refusal check matches phrases. It misses new wordings, and replies that decline but then help anyway. It can also flag a helpful reply, such as "Si no se puede abrir Excel, reinicia" (if Excel can't be opened, restart). Read some replies by hand before trusting it on a new model, or use a `rubric` check.
 - In the refusal example, chance alone moves the baseline 6 points, more than the 5 point limit. It needs more cases.
 - Speed is recorded on one computer, so compare it only within the same recording.
 - Anyone who can edit the recordings file can fake a pass, so review changes to it.
