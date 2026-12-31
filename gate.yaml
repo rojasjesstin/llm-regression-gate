@@ -10,7 +10,7 @@ baseline:
 
 candidate:
   provider: ollama
-  model: qwen3:8b
+  model: qwen2.5:3b
   prompt: prompts/triage-v2.txt
 
 # Largest drop allowed, in percentage points.
