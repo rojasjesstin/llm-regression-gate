@@ -7,6 +7,7 @@ name = "llm-regression-gate"
 version = "0.1.0"
 description = "Catches when an LLM gets worse after a model, prompt or setting change"
 requires-python = ">=3.12"
+license = "MIT"
 dependencies = ["anthropic>=2.25", "pyyaml>=6.0"]
 
 [project.scripts]
