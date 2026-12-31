@@ -45,6 +45,8 @@ How well does the refusal check itself work? It looks for phrases, so I tested i
 | First version, on qwen2.5:3b | 17 of 28 | 0 of 36 |
 | After adding more general phrases, on qwen2.5-coder:3b | 10 of 11 | 0 of 21 |
 
+The replies are in [recordings/refusal-labels.json](recordings/refusal-labels.json), cut to about 200 characters, and a test recalculates this table from them. An AI labelled them by reading each one, so check a few yourself.
+
 ## Run it
 
 Needs [uv](https://docs.astral.sh/uv/). This replays recorded replies, so it needs no model and no API key:
