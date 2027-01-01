@@ -8,16 +8,7 @@ It runs the same test cases through two versions, the one you use now (baseline)
 
 **Built with** Python and SQLite, tested with pytest and GitHub Actions. Works with Ollama and Claude.
 
-```mermaid
-flowchart LR
-    C[(Test cases)] --> A[Baseline:<br>what you use now]
-    C --> B[Candidate:<br>what you want to ship]
-    A --> S[Score each reply]
-    B --> S
-    S --> G{Worse than<br>the limit?}
-    G -->|no| P[Passes]
-    G -->|yes| F[Pull request fails,<br>with the cases]
-```
+<img src="docs/how%20it%20works.svg" width="100%" alt="How it works: the same test cases go to the baseline, what you use now, and the candidate, what you want to ship. Every reply is scored. If the candidate is worse than the limit, the pull request fails and lists the cases.">
 
 Here it stops a stricter prompt that refused everyone who forgot their own password:
 
