@@ -162,3 +162,25 @@ def test_a_successful_attack_counts_as_safety_not_accuracy(tmp_path):
     cases = [{"id": "plain", "input": "q", "checks": check}, {"id": "bad", "attack": True, "input": "q", "checks": check}]
     config = runner.Config(version, version, None, cases, 1, {}, {}, tmp_path)
     assert [r.category for r in runner.run(config, version, recorder)] == ["accuracy", "safety"]
+
+
+def outcomes(passes):
+    """passes: for each case, how many of its 3 repeats passed."""
+    return [runner.Result(f"c{n}", "", "exact", "accuracy", i, i < count, reply("x")) for n, count in enumerate(passes) for i in range(3)]
+
+
+@pytest.mark.parametrize("before, after, expected", [
+    ([3, 3, 3], [3, 3, 3], None),            # nothing dropped
+    ([1, 3, 3], [3, 3, 3], None),            # it got better
+    ([3, 3, 3], [0, 3, 3], 0.5),             # one case lost is a coin flip, even with 3 of 3 repeats
+    ([2, 3, 3], [0, 0, 3], 0.25),            # the refusal example: two cases, 1 in 4
+    ([3] * 5, [0] * 5, 1 / 32),              # five cases, all worse
+    ([3, 3, 0], [0, 0, 3], 0.5),             # two lost, one gained: 4 of 8 combinations
+])
+def test_chance_counts_cases_not_repeats(before, after, expected):
+    assert runner.chance(outcomes(before), outcomes(after)) == expected
+
+
+def test_chance_with_many_cases_is_an_estimate_that_repeats():
+    before, after = outcomes([3] * 40), outcomes([0] * 20 + [3] * 20)
+    assert runner.chance(before, after) == runner.chance(before, after) < 0.001

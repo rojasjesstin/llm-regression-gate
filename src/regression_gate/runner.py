@@ -1,6 +1,8 @@
 """Loads the config, runs both versions over every case, and decides pass or fail."""
+import random
 from collections import defaultdict
 from dataclasses import dataclass
+from itertools import product
 from pathlib import Path
 from statistics import mean, median
 
@@ -106,6 +108,27 @@ def score(results: list[Result]) -> float:
     return 100 * mean(r.passed for r in results)
 
 
+def chance(before: list[Result], after: list[Result]) -> float | None:
+    """How often luck alone gives a drop this big, if both versions are equally good. None when nothing dropped.
+
+    Paired sign-flip test. Repeats of one case are not independent, so each case counts once, as its total change.
+    """
+    change = defaultdict(int)
+    for sign, side in ((1, before), (-1, after)):
+        for result in side:
+            change[result.case] += sign * result.passed
+    moved = [abs(lost) for lost in change.values() if lost]
+    drop = sum(change.values())
+    if drop <= 0:
+        return None
+    if len(moved) <= 14:  # every combination, so the answer is exact
+        flips = list(product((1, -1), repeat=len(moved)))
+        return mean(sum(sign * size for sign, size in zip(signs, moved)) >= drop for signs in flips)
+    dice = random.Random(0)  # fixed seed: the same replies always give the same report
+    hits = sum(sum(dice.choice((1, -1)) * size for size in moved) >= drop for _ in range(20_000))
+    return (hits + 1) / 20_001
+
+
 def _grouped(results: list[Result], key) -> dict:
     groups = defaultdict(list)
     for result in results:
@@ -134,7 +157,8 @@ def compare(config: Config, before: list[Result], after: list[Result]) -> dict:
         limit = config.max_drop[category]
         failed = round(a - b, 6) > limit
         quality.append({"category": category, "baseline": a, "candidate": b, "limit": limit,
-                        "noise": max(rounds) - min(rounds), "failed": failed})
+                        "noise": max(rounds) - min(rounds), "chance": chance(old[category], new[category]),
+                        "failed": failed})
         if failed:
             failures.append(f"{category} fell {a - b:.1f} points (limit {limit})")
 

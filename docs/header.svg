@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="llm-regression-gate: Fails the pull request when a model or prompt gets worse.">
+<rect width="1200" height="300" rx="14" fill="#10231f"/><clipPath id="c"><rect width="1200" height="300" rx="14"/></clipPath>
+<g clip-path="url(#c)" fill="none" stroke="#e08a4f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M 880 62 H 985 L 1025 150 H 1066" stroke-dasharray="none"/><path d="M 886 88 H 981 L 1021 176 H 1066" stroke-dasharray="90 18 400"/><path d="M 892 114 H 977 L 1017 202 H 1066" stroke-dasharray="150 20 300"/><path d="M 898 140 H 973 L 1013 228 H 1066" stroke-dasharray="50 18 400"/><path d="M 904 166 H 969 L 1009 254 H 1066" stroke-dasharray="none"/><path d="M 1092 40 V 270" stroke-width="12"/><path d="M 1124 62 H 1170 M 1124 88 H 1170 M 1124 114 H 1170" stroke-dasharray="2 20" opacity=".55"/></g>
+<text x="60" y="108" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="60" font-weight="700" letter-spacing="-1.2" fill="#f1ead9">llm-regression-gate</text>
+<text x="62" y="158" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" fill="#c9d6cc">Fails the pull request when a model or prompt gets worse.</text>
+<rect x="62" y="186" width="72" height="4" fill="#e08a4f"/>
+<g font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="24">
+<text x="62" y="244" fill="#f1ead9">5<tspan fill="#8fb3a5"> quality and cost checks</tspan></text>
+<text x="436" y="244" fill="#f1ead9">0<tspan fill="#8fb3a5"> API keys needed in CI</tspan></text>
+</g></svg>

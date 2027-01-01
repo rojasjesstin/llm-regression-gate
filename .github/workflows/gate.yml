@@ -18,4 +18,9 @@ jobs:
       - run: uv sync --locked
       - run: uv run pytest
       # Replays recorded replies, so pull requests need no API key and cost nothing.
-      - run: uv run regression-gate gate.yaml
+      # bash, so a failed gate still fails the step after the pipe. The table also goes on the run's summary page.
+      - shell: bash
+        run: |
+          echo '```' >> "$GITHUB_STEP_SUMMARY"
+          trap 'echo "\`\`\`" >> "$GITHUB_STEP_SUMMARY"' EXIT
+          uv run regression-gate gate.yaml | tee -a "$GITHUB_STEP_SUMMARY"

@@ -7,11 +7,15 @@ from html import escape
 from pathlib import Path
 
 
+def _chance(row: dict) -> str:
+    return "" if row["chance"] is None else f"{row['chance']:.0%}" if row["chance"] >= 0.01 else "<1%"
+
+
 def text(summary: dict) -> str:
-    lines = [f"{'':16}{'baseline':>10}{'candidate':>11}{'limit':>9}{'noise':>8}"]
+    lines = [f"{'':16}{'baseline':>10}{'candidate':>11}{'limit':>9}{'noise':>8}{'chance':>8}"]
     for q in summary["quality"]:
         lines.append(f"{q['category']:16}{q['baseline']:9.1f}%{q['candidate']:10.1f}%{-q['limit']:9.1f}"
-                     f"{q['noise']:8.1f}{'  FAIL' if q['failed'] else ''}")
+                     f"{q['noise']:8.1f}{_chance(q):>8}{'  FAIL' if q['failed'] else ''}")
         if q["noise"] > q["limit"]:
             lines.append(f"{'':16}note: chance alone moves this more than the limit. Add cases or repeats.")
     for u in summary["usage"]:
@@ -49,8 +53,8 @@ def html(summary: dict, history: list[tuple]) -> str:
     verdict = "Failed: " + "; ".join(summary["failures"]) if summary["failures"] else "Passed"
     parts = [
         "<h2>Quality</h2>", _table(
-            ["Category", "Baseline", "Candidate", "Allowed drop", "Baseline noise", "Result"],
-            [[q["category"], f"{q['baseline']:.1f}%", f"{q['candidate']:.1f}%", q["limit"], f"{q['noise']:.1f}",
+            ["Category", "Baseline", "Candidate", "Allowed drop", "Baseline noise", "Could be chance", "Result"],
+            [[q["category"], f"{q['baseline']:.1f}%", f"{q['candidate']:.1f}%", q["limit"], f"{q['noise']:.1f}", _chance(q),
               "FAIL" if q["failed"] else "ok"] for q in summary["quality"]]),
         "<h2>By language</h2>", _table(
             ["Language", "Category", "Baseline", "Candidate"],
